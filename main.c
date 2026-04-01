@@ -17,6 +17,7 @@ int main()
   for (int i=0; i<tamano; i++)
     {
     printf("%d ", Var[i]);
+    printf("\n");
     }
 
     return 0;

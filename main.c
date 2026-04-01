@@ -19,6 +19,6 @@ int main()
     printf("%d ", Var[i]);
     printf("\n");
     }
-
+//fin
     return 0;
 }
